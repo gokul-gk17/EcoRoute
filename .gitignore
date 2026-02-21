@@ -1,0 +1,15 @@
+# Root dependencies
+node_modules/
+
+# Backend dependencies
+server/node_modules/
+server/.env
+
+# Frontend dependencies
+client/node_modules/
+client/dist/
+client/.env
+
+# IDE and System files
+.vscode/
+.DS_Store
